@@ -1,20 +1,20 @@
 <h1 align="center">UAP — 统一应用平台 (Unified Application Platform)</h1>
 
 <p align="center">
-  <strong>面向制造业的超级应用平台，业务人员自主搭建工厂应用</strong>
+ <strong>面向制造业的超级应用平台，业务人员自主搭建工厂应用</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-1.25+-00ADD8.svg" alt="Go 1.25+">
-  <img src="https://img.shields.io/badge/React-16.8+-61DAFB.svg" alt="React">
-  <img src="https://img.shields.io/badge/MongoDB-5.0+-47A248.svg" alt="MongoDB 5.0+">
-  <img src="https://img.shields.io/badge/Docker-Compose%20v2-2496ED.svg" alt="Docker Compose">
-  <img src="https://img.shields.io/badge/License-Apache--2.0-green.svg" alt="License Apache-2.0">
-  <img src="https://img.shields.io/github/stars/qxerp/UAP-Deploy?label=GitHub%20Stars" alt="GitHub Stars">
+ <img src="https://img.shields.io/badge/Go-1.25+-00ADD8.svg" alt="Go 1.25+">
+ <img src="https://img.shields.io/badge/React-16.8+-61DAFB.svg" alt="React">
+ <img src="https://img.shields.io/badge/MongoDB-5.0+-47A248.svg" alt="MongoDB 5.0+">
+ <img src="https://img.shields.io/badge/Docker-Compose%20v2-2496ED.svg" alt="Docker Compose">
+ <img src="https://img.shields.io/badge/License-Apache--2.0-green.svg" alt="License Apache-2.0">
+ <img src="https://img.shields.io/github/stars/qxerp/UAP-Deploy?label=GitHub%20Stars" alt="GitHub Stars">
 </p>
 
 <p align="center">
-  📖 <strong>简体中文</strong> | <a href="./README.en.md">📖 English</a> | <a href="./README.ja-JP.md">📖 日本語</a> | <a href="./README.ko-KR.md">📖 한국어</a> | <a href="./README.ar-SA.md">📖 العربية</a> | <a href="./README.vi-VN.md">📖 Tiếng Việt</a>
+ 📖 <strong>简体中文</strong> | <a href="./README.en.md">📖 English</a> | <a href="./README.ja-JP.md">📖 日本語</a> | <a href="./README.ko-KR.md">📖 한국어</a> | <a href="./README.ar-SA.md">📖 العربية</a> | <a href="./README.vi-VN.md">📖 Tiếng Việt</a>
 </p>
 
 ---
@@ -95,19 +95,19 @@ cd UAP-Deploy/linux-docker
 
 ```mermaid
 flowchart TB
-  User["业务人员 / 工厂现场 / 管理员 (PC & H5)"] --> Web["UAP-Web (React / Nginx)"]
-  Web -->|"HTTP / WebSocket"| Server["UAP-Server (Go 1.25 Standalone)"]
-  subgraph Core["UAP-Server 核心引擎 (AGPL-3.0-only)"]
-    Org["组织 / 角色 / 数据权限"]
-    Sheet["动态工作表 / 视图 / 规则 / 打印 / 应用导入"]
-    WF["原生工作流引擎 (纯 Mongo 持久总线)"]
-    BI["统计图表 / 自定义页面"]
-    Collab["任务 / 日程 / 知识文件库 / IM / 通知"]
-    Third["钉钉 / 企微 / 飞书 / OpenAPI"]
-  end
-  Server --> Core
-  Core --> Mongo[("MongoDB 5.0+ (元数据 / 行数据 / 工作流总线)")]
-  Core --> LocalFS[("LocalFS 本地附件存储")]
+ User["业务人员 / 工厂现场 / 管理员 (PC & H5)"] --> Web["UAP-Web (React / Nginx)"]
+ Web -->|"HTTP / WebSocket"| Server["UAP-Server (Go 1.25 Standalone)"]
+ subgraph Core["UAP-Server 核心引擎 (AGPL-3.0-only)"]
+ Org["组织 / 角色 / 数据权限"]
+ Sheet["动态工作表 / 视图 / 规则 / 打印 / 应用导入"]
+ WF["原生工作流引擎 (纯 Mongo 持久总线)"]
+ BI["统计图表 / 自定义页面"]
+ Collab["任务 / 日程 / 知识文件库 / IM / 通知"]
+ Third["钉钉 / 企微 / 飞书 / OpenAPI"]
+ end
+ Server --> Core
+ Core --> Mongo[("MongoDB 5.0+ (元数据 / 行数据 / 工作流总线)")]
+ Core --> LocalFS[("LocalFS 本地附件存储")]
 ```
 
 ---
@@ -143,10 +143,10 @@ UAP 采用清晰的前后端分离与模块化设计。如果您想深入学习�
 ## 开源协议与商业服务
 
 - **开源协议**：
-  - `UAP-Deploy` 与 `UAP-Web` 采用 **Apache License 2.0** 协议发布；
-  - `UAP-Server` 采用 **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)** 协议发布，版权归 **杭州览风网络科技有限公司** 所有。
+ - `UAP-Deploy` 与 `UAP-Web` 采用 **Apache License 2.0** 协议发布；
+ - `UAP-Server` 采用 **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)** 协议发布。
 - **企业版与商业授权**：
-  - 如需企业级高可用集群（Kafka / Redis / MinIO）、AI 驱动快速应用生成、数据集成（ETL）、超级搜索（OpenSearch）、OCR 识别插件、supOS 扩展、应用导出/升级或商业闭源源码授权，请访问官网 **[https://www.qxerp.com](https://www.qxerp.com)** 联系我们。
+ - 如需企业级高可用集群（Kafka / Redis / MinIO）、AI 驱动快速应用生成、数据集成（ETL）、超级搜索（OpenSearch）、OCR 识别插件、supOS 扩展、应用导出/升级或商业闭源源码授权，请访问官网 **[https://www.qxerp.com](https://www.qxerp.com)** 联系我们。
 
 ## 使命与愿景
 

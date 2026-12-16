@@ -1,20 +1,20 @@
 <h1 align="center">UAP — 統合アプリケーションプラットフォーム (Unified Application Platform)</h1>
 
 <p align="center">
-  <strong>製造業向けスーパーアプリケーションプラットフォーム — 現場の業務担当者が工場アプリを自ら構築</strong>
+ <strong>製造業向けスーパーアプリケーションプラットフォーム — 現場の業務担当者が工場アプリを自ら構築</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-1.25+-00ADD8.svg" alt="Go 1.25+">
-  <img src="https://img.shields.io/badge/React-16.8+-61DAFB.svg" alt="React">
-  <img src="https://img.shields.io/badge/MongoDB-5.0+-47A248.svg" alt="MongoDB 5.0+">
-  <img src="https://img.shields.io/badge/Docker-Compose%20v2-2496ED.svg" alt="Docker Compose">
-  <img src="https://img.shields.io/badge/License-Apache--2.0-green.svg" alt="License Apache-2.0">
-  <img src="https://img.shields.io/github/stars/qxerp/UAP-Deploy?label=GitHub%20Stars" alt="GitHub Stars">
+ <img src="https://img.shields.io/badge/Go-1.25+-00ADD8.svg" alt="Go 1.25+">
+ <img src="https://img.shields.io/badge/React-16.8+-61DAFB.svg" alt="React">
+ <img src="https://img.shields.io/badge/MongoDB-5.0+-47A248.svg" alt="MongoDB 5.0+">
+ <img src="https://img.shields.io/badge/Docker-Compose%20v2-2496ED.svg" alt="Docker Compose">
+ <img src="https://img.shields.io/badge/License-Apache--2.0-green.svg" alt="License Apache-2.0">
+ <img src="https://img.shields.io/github/stars/qxerp/UAP-Deploy?label=GitHub%20Stars" alt="GitHub Stars">
 </p>
 
 <p align="center">
-  <a href="./README.md">📖 简体中文</a> | <a href="./README.en.md">📖 English</a> | 📖 <strong>日本語</strong> | <a href="./README.ko-KR.md">📖 한국어</a> | <a href="./README.ar-SA.md">📖 العربية</a> | <a href="./README.vi-VN.md">📖 Tiếng Việt</a>
+ <a href="./README.md">📖 简体中文</a> | <a href="./README.en.md">📖 English</a> | 📖 <strong>日本語</strong> | <a href="./README.ko-KR.md">📖 한국어</a> | <a href="./README.ar-SA.md">📖 العربية</a> | <a href="./README.vi-VN.md">📖 Tiếng Việt</a>
 </p>
 
 ---
@@ -93,19 +93,19 @@ cd UAP-Deploy/linux-docker
 
 ```mermaid
 flowchart TB
-  User["業務担当者 / 工場現場 / 管理者 (PC & H5)"] --> Web["UAP-Web (React / Nginx)"]
-  Web -->|"HTTP / WebSocket"| Server["UAP-Server (Go 1.25 Standalone)"]
-  subgraph Core["UAP-Server コアエンジン (AGPL-3.0-only)"]
-    Org["組織 / ロール / データ権限"]
-    Sheet["動的ワークシート / ビュー / ルール / 印刷 / アプリインポート"]
-    WF["ネイティブワークフロー (MongoDB 永続バス)"]
-    BI["統計チャート / カスタムページ"]
-    Collab["タスク / カレンダー / ファイルドライブ / IM / 通知"]
-    Third["DingTalk / WeCom / Lark / OpenAPI"]
-  end
-  Server --> Core
-  Core --> Mongo[("MongoDB 5.0+")]
-  Core --> LocalFS[("LocalFS 添付ファイル保存")]
+ User["業務担当者 / 工場現場 / 管理者 (PC & H5)"] --> Web["UAP-Web (React / Nginx)"]
+ Web -->|"HTTP / WebSocket"| Server["UAP-Server (Go 1.25 Standalone)"]
+ subgraph Core["UAP-Server コアエンジン (AGPL-3.0-only)"]
+ Org["組織 / ロール / データ権限"]
+ Sheet["動的ワークシート / ビュー / ルール / 印刷 / アプリインポート"]
+ WF["ネイティブワークフロー (MongoDB 永続バス)"]
+ BI["統計チャート / カスタムページ"]
+ Collab["タスク / カレンダー / ファイルドライブ / IM / 通知"]
+ Third["DingTalk / WeCom / Lark / OpenAPI"]
+ end
+ Server --> Core
+ Core --> Mongo[("MongoDB 5.0+")]
+ Core --> LocalFS[("LocalFS 添付ファイル保存")]
 ```
 
 ---
@@ -122,5 +122,5 @@ flowchart TB
 
 ## ライセンスと商用サービス
 
-- `UAP-Deploy` および `UAP-Web` は **Apache License 2.0**、`UAP-Server` は **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)** で公開されています。著作権：**杭州覧風網絡科技有限公司（Hangzhou Lanfeng Network Technology Co., Ltd.）**。
+- `UAP-Deploy` および `UAP-Web` は **Apache License 2.0**、`UAP-Server` は **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)** で公開されています。
 - AI アプリ自動生成、データ統合（ETL）、OpenSearch 検索、OCR、supOS 拡張、HA クラスタリングや商用ライセンスについては **[https://www.qxerp.com](https://www.qxerp.com)** をご覧ください。

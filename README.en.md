@@ -1,20 +1,20 @@
 <h1 align="center">UAP — Unified Application Platform</h1>
 
 <p align="center">
-  <strong>A Super Application Platform for Manufacturing — Empowering Business Teams to Build Factory Applications Independently</strong>
+ <strong>A Super Application Platform for Manufacturing — Empowering Business Teams to Build Factory Applications Independently</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-1.25+-00ADD8.svg" alt="Go 1.25+">
-  <img src="https://img.shields.io/badge/React-16.8+-61DAFB.svg" alt="React">
-  <img src="https://img.shields.io/badge/MongoDB-5.0+-47A248.svg" alt="MongoDB 5.0+">
-  <img src="https://img.shields.io/badge/Docker-Compose%20v2-2496ED.svg" alt="Docker Compose">
-  <img src="https://img.shields.io/badge/License-Apache--2.0-green.svg" alt="License Apache-2.0">
-  <img src="https://img.shields.io/github/stars/qxerp/UAP-Deploy?label=GitHub%20Stars" alt="GitHub Stars">
+ <img src="https://img.shields.io/badge/Go-1.25+-00ADD8.svg" alt="Go 1.25+">
+ <img src="https://img.shields.io/badge/React-16.8+-61DAFB.svg" alt="React">
+ <img src="https://img.shields.io/badge/MongoDB-5.0+-47A248.svg" alt="MongoDB 5.0+">
+ <img src="https://img.shields.io/badge/Docker-Compose%20v2-2496ED.svg" alt="Docker Compose">
+ <img src="https://img.shields.io/badge/License-Apache--2.0-green.svg" alt="License Apache-2.0">
+ <img src="https://img.shields.io/github/stars/qxerp/UAP-Deploy?label=GitHub%20Stars" alt="GitHub Stars">
 </p>
 
 <p align="center">
-  <a href="./README.md">📖 简体中文</a> | 📖 <strong>English</strong> | <a href="./README.ja-JP.md">📖 日本語</a> | <a href="./README.ko-KR.md">📖 한국어</a> | <a href="./README.ar-SA.md">📖 العربية</a> | <a href="./README.vi-VN.md">📖 Tiếng Việt</a>
+ <a href="./README.md">📖 简体中文</a> | 📖 <strong>English</strong> | <a href="./README.ja-JP.md">📖 日本語</a> | <a href="./README.ko-KR.md">📖 한국어</a> | <a href="./README.ar-SA.md">📖 العربية</a> | <a href="./README.vi-VN.md">📖 Tiếng Việt</a>
 </p>
 
 ---
@@ -95,19 +95,19 @@ See the [Complete Installation Guide (docs/INSTALL.en.md)](./docs/INSTALL.en.md)
 
 ```mermaid
 flowchart TB
-  User["Business Teams / Shop Floor / Admins (PC & H5)"] --> Web["UAP-Web (React / Nginx)"]
-  Web -->|"HTTP / WebSocket"| Server["UAP-Server (Go 1.25 Standalone)"]
-  subgraph Core["UAP-Server Core Engine (AGPL-3.0-only)"]
-    Org["Org / Roles / Data Permissions"]
-    Sheet["Dynamic Worksheets / Views / Rules / Print / App Import"]
-    WF["Native Workflow Runtime (MongoDB Durable Bus)"]
-    BI["Charts / Custom Pages"]
-    Collab["Tasks / Calendar / File Drive / IM / Inbox"]
-    Third["DingTalk / WeCom / Lark / OpenAPI"]
-  end
-  Server --> Core
-  Core --> Mongo[("MongoDB 5.0+ (Metadata / Rows / Workflow Bus)")]
-  Core --> LocalFS[("LocalFS File Storage")]
+ User["Business Teams / Shop Floor / Admins (PC & H5)"] --> Web["UAP-Web (React / Nginx)"]
+ Web -->|"HTTP / WebSocket"| Server["UAP-Server (Go 1.25 Standalone)"]
+ subgraph Core["UAP-Server Core Engine (AGPL-3.0-only)"]
+ Org["Org / Roles / Data Permissions"]
+ Sheet["Dynamic Worksheets / Views / Rules / Print / App Import"]
+ WF["Native Workflow Runtime (MongoDB Durable Bus)"]
+ BI["Charts / Custom Pages"]
+ Collab["Tasks / Calendar / File Drive / IM / Inbox"]
+ Third["DingTalk / WeCom / Lark / OpenAPI"]
+ end
+ Server --> Core
+ Core --> Mongo[("MongoDB 5.0+ (Metadata / Rows / Workflow Bus)")]
+ Core --> LocalFS[("LocalFS File Storage")]
 ```
 
 ---
@@ -143,10 +143,10 @@ UAP cleanly separates frontend, backend, and deployment. If you want to learn ho
 ## License & Commercial Services
 
 - **Open-Source Licenses**:
-  - `UAP-Deploy` and `UAP-Web` are licensed under **Apache License 2.0**.
-  - `UAP-Server` is licensed under **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)**. Copyright © 2025-2026 **Hangzhou Lanfeng Network Technology Co., Ltd. (杭州览风网络科技有限公司)**.
+ - `UAP-Deploy` and `UAP-Web` are licensed under **Apache License 2.0**.
+ - `UAP-Server` is licensed under **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)**.
 - **Enterprise Edition & Commercial Licensing**:
-  - For AI-driven application generation, Data Integration / ETL, Super Search (OpenSearch), OCR plugins, supOS extensions, application export/upgrade, HA clustering (Kafka / Redis / MinIO), or commercial source licensing, visit **[https://www.qxerp.com](https://www.qxerp.com)**.
+ - For AI-driven application generation, Data Integration / ETL, Super Search (OpenSearch), OCR plugins, supOS extensions, application export/upgrade, HA clustering (Kafka / Redis / MinIO), or commercial source licensing, visit **[https://www.qxerp.com](https://www.qxerp.com)**.
 
 ## Mission & Vision
 

@@ -1,20 +1,20 @@
 <h1 align="center">UAP — منصة التطبيقات الموحدة (Unified Application Platform)</h1>
 
 <p align="center">
-  <strong>منصة تطبيقات فائقة لقطاع التصنيع — تمكّن فرق الأعمال من بناء تطبيقات المصانع ذاتيًا بدون برمجة</strong>
+ <strong>منصة تطبيقات فائقة لقطاع التصنيع — تمكّن فرق الأعمال من بناء تطبيقات المصانع ذاتيًا بدون برمجة</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-1.25+-00ADD8.svg" alt="Go 1.25+">
-  <img src="https://img.shields.io/badge/React-16.8+-61DAFB.svg" alt="React">
-  <img src="https://img.shields.io/badge/MongoDB-5.0+-47A248.svg" alt="MongoDB 5.0+">
-  <img src="https://img.shields.io/badge/Docker-Compose%20v2-2496ED.svg" alt="Docker Compose">
-  <img src="https://img.shields.io/badge/License-Apache--2.0-green.svg" alt="License Apache-2.0">
-  <img src="https://img.shields.io/github/stars/qxerp/UAP-Deploy?label=GitHub%20Stars" alt="GitHub Stars">
+ <img src="https://img.shields.io/badge/Go-1.25+-00ADD8.svg" alt="Go 1.25+">
+ <img src="https://img.shields.io/badge/React-16.8+-61DAFB.svg" alt="React">
+ <img src="https://img.shields.io/badge/MongoDB-5.0+-47A248.svg" alt="MongoDB 5.0+">
+ <img src="https://img.shields.io/badge/Docker-Compose%20v2-2496ED.svg" alt="Docker Compose">
+ <img src="https://img.shields.io/badge/License-Apache--2.0-green.svg" alt="License Apache-2.0">
+ <img src="https://img.shields.io/github/stars/qxerp/UAP-Deploy?label=GitHub%20Stars" alt="GitHub Stars">
 </p>
 
 <p align="center">
-  <a href="./README.md">📖 简体中文</a> | <a href="./README.en.md">📖 English</a> | <a href="./README.ja-JP.md">📖 日本語</a> | <a href="./README.ko-KR.md">📖 한국어</a> | 📖 <strong>العربية</strong> | <a href="./README.vi-VN.md">📖 Tiếng Việt</a>
+ <a href="./README.md">📖 简体中文</a> | <a href="./README.en.md">📖 English</a> | <a href="./README.ja-JP.md">📖 日本語</a> | <a href="./README.ko-KR.md">📖 한국어</a> | 📖 <strong>العربية</strong> | <a href="./README.vi-VN.md">📖 Tiếng Việt</a>
 </p>
 
 ---
@@ -79,5 +79,5 @@ cd UAP-Deploy/linux-docker
 
 ## الترخيص والخدمات التجارية
 
-- يخضع `UAP-Deploy` و`UAP-Web` لرخصة **Apache License 2.0**، ويخضع `UAP-Server` لرخصة **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)**. حقوق النشر © 2025-2026 **Hangzhou Lanfeng Network Technology Co., Ltd. (杭州览风网络科技有限公司)**.
+- يخضع `UAP-Deploy` و`UAP-Web` لرخصة **Apache License 2.0**، ويخضع `UAP-Server` لرخصة **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)**.
 - للاستفسار عن إصدار المؤسسات (توليد التطبيقات بالذكاء الاصطناعي، ETL، OpenSearch، OCR، التراخيص التجارية) يرجى زيارة **[https://www.qxerp.com](https://www.qxerp.com)**.

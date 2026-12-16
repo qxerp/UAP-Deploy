@@ -1,20 +1,20 @@
 <h1 align="center">UAP — 통합 애플리케이션 플랫폼 (Unified Application Platform)</h1>
 
 <p align="center">
-  <strong>제조업을 위한 슈퍼 애플리케이션 플랫폼 — 현업 담당자가 직접 공장 애플리케이션을 구축</strong>
+ <strong>제조업을 위한 슈퍼 애플리케이션 플랫폼 — 현업 담당자가 직접 공장 애플리케이션을 구축</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-1.25+-00ADD8.svg" alt="Go 1.25+">
-  <img src="https://img.shields.io/badge/React-16.8+-61DAFB.svg" alt="React">
-  <img src="https://img.shields.io/badge/MongoDB-5.0+-47A248.svg" alt="MongoDB 5.0+">
-  <img src="https://img.shields.io/badge/Docker-Compose%20v2-2496ED.svg" alt="Docker Compose">
-  <img src="https://img.shields.io/badge/License-Apache--2.0-green.svg" alt="License Apache-2.0">
-  <img src="https://img.shields.io/github/stars/qxerp/UAP-Deploy?label=GitHub%20Stars" alt="GitHub Stars">
+ <img src="https://img.shields.io/badge/Go-1.25+-00ADD8.svg" alt="Go 1.25+">
+ <img src="https://img.shields.io/badge/React-16.8+-61DAFB.svg" alt="React">
+ <img src="https://img.shields.io/badge/MongoDB-5.0+-47A248.svg" alt="MongoDB 5.0+">
+ <img src="https://img.shields.io/badge/Docker-Compose%20v2-2496ED.svg" alt="Docker Compose">
+ <img src="https://img.shields.io/badge/License-Apache--2.0-green.svg" alt="License Apache-2.0">
+ <img src="https://img.shields.io/github/stars/qxerp/UAP-Deploy?label=GitHub%20Stars" alt="GitHub Stars">
 </p>
 
 <p align="center">
-  <a href="./README.md">📖 简体中文</a> | <a href="./README.en.md">📖 English</a> | <a href="./README.ja-JP.md">📖 日本語</a> | 📖 <strong>한국어</strong> | <a href="./README.ar-SA.md">📖 العربية</a> | <a href="./README.vi-VN.md">📖 Tiếng Việt</a>
+ <a href="./README.md">📖 简体中文</a> | <a href="./README.en.md">📖 English</a> | <a href="./README.ja-JP.md">📖 日本語</a> | 📖 <strong>한국어</strong> | <a href="./README.ar-SA.md">📖 العربية</a> | <a href="./README.vi-VN.md">📖 Tiếng Việt</a>
 </p>
 
 ---
@@ -101,5 +101,5 @@ cd UAP-Deploy/linux-docker
 
 ## 라이선스 및 상용 서비스
 
-- `UAP-Deploy` 와 `UAP-Web` 은 **Apache License 2.0**, `UAP-Server` 는 **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)** 라이선스를 따릅니다. 저작권: **杭州览风网络科技有限公司**.
+- `UAP-Deploy` 와 `UAP-Web` 은 **Apache License 2.0**, `UAP-Server` 는 **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)** 라이선스를 따릅니다.
 - AI 앱 자동 생성, 데이터 통합(ETL), OpenSearch, OCR, supOS 확장, HA 클러스터링 및 상용 라이선스 문의는 **[https://www.qxerp.com](https://www.qxerp.com)** 을 방문해 주세요.
