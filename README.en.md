@@ -4,13 +4,32 @@
 
 **UAP (Unified Application Platform)** — **A Super Application Platform for Manufacturing, empowering business teams to build factory applications independently.**
 
-**UAP-Deploy** is the official packaging and deployment repository for the UAP Community Edition. It provides three distribution modes so manufacturing teams and developers can self-host UAP with full data sovereignty and zero vendor lock-in. Official website: [https://www.qxerp.com](https://www.qxerp.com)
+**UAP-Deploy** is the **primary entry repository** for the UAP Community Edition. It provides turnkey packaging scripts, Linux Docker Compose / Lite portable / Windows `.exe` distributions, and bilingual installation guides so manufacturing teams and developers can self-host UAP with full data sovereignty and zero vendor lock-in. Official website: [https://www.qxerp.com](https://www.qxerp.com)
 
-## Companion Repositories
+---
 
-- Backend: **UAP-Server** (Go, `AGPL-3.0-only`)
-- Frontend: **UAP-Web** (React, `Apache-2.0`)
-- Packaging & Deployment: **UAP-Deploy** (`Apache-2.0`)
+## Open-Source Repository Map
+
+| Repository | Role | Stack & License | Audience |
+| --- | --- | --- | --- |
+| **[qxerp/UAP-Deploy](https://github.com/qxerp/UAP-Deploy)** *(this repo · Start Here)* | One-click install, packaging & ops | Docker / Shell / Inno Setup · `Apache-2.0` | Quick evaluation, production deployment, offline/desktop installers |
+| **[qxerp/UAP-Server](https://github.com/qxerp/UAP-Server)** | Open-source Go backend source | Go 1.25 + MongoDB · `AGPL-3.0-only` | Studying no-code/workflow architecture & backend customization |
+| **[qxerp/UAP-Web](https://github.com/qxerp/UAP-Web)** | Open-source React frontend source | React + Webpack · `Apache-2.0` | Studying visual form/view/workflow designers & UI customization |
+
+---
+
+## Want to Study the Source & Build Your Own No-Code Platform?
+
+If you want to go beyond deployment and dive into how an enterprise no-code platform is engineered—dynamic schema modeling, multi-view worksheets, RBAC, and a durable workflow runtime—jump straight into the source repositories:
+
+- **Backend Engine & Architecture → [qxerp/UAP-Server](https://github.com/qxerp/UAP-Server)**
+  - Explore dynamic worksheet metadata & row storage (`internal/worksheet`), the native Go + MongoDB workflow engine (`internal/workflow`), organization & row-level permissions (`internal/permission`, `internal/syscore`), chart aggregation (`internal/report`), application copy/import (`internal/packageops`), OpenAPI, and DingTalk/WeCom/Lark integrations.
+- **Frontend Designers & UI → [qxerp/UAP-Web](https://github.com/qxerp/UAP-Web)**
+  - Explore the drag-and-drop form builder (`src/pages/widgetConfig`), multi-dimensional worksheet views (`src/pages/worksheet`), visual workflow canvas (`src/pages/workflow`), and custom pages / analytics dashboards (`src/pages/customPage`, `src/pages/Statistics`).
+
+> Recommended path: launch a working stack in minutes with **UAP-Deploy**, then clone [UAP-Server](https://github.com/qxerp/UAP-Server) and [UAP-Web](https://github.com/qxerp/UAP-Web) to debug, learn, and build your own no-code platform.
+
+---
 
 ## Packaging Modes
 
