@@ -1,0 +1,26 @@
+{
+  "format": "gzip-tar-bson-v1",
+  "sha256": "3c99ce213e36be43e2917dbedb5a5fa3273a413f82a9b8f04742ddf231d2f65e",
+  "collections": {
+    "ncapp/apk.bson": 1,
+    "ncapp/approle.bson": 2,
+    "ncapp/section.bson": 1,
+    "ncapp/sectionsort.bson": 1,
+    "nocode/sys_config.bson": 4,
+    "nocode/sys_department.bson": 1,
+    "nocode/sys_dict_data.bson": 8,
+    "nocode/sys_dict_type.bson": 5,
+    "nocode/sys_fixed_data.bson": 15,
+    "nocode/sys_permission.bson": 17,
+    "nocode/sys_project.bson": 1,
+    "nocode/sys_project_user.bson": 1,
+    "nocode/sys_role.bson": 4,
+    "nocode/sys_role_permission.bson": 7,
+    "nocode/sys_user.bson": 1,
+    "nocode/sys_user_info.bson": 1,
+    "nocode/sys_user_role.bson": 1,
+    "nocode/worksheet.bson": 4,
+    "nocode/wscontrols.bson": 26,
+    "nocode/wsview.bson": 4
+  }
+}

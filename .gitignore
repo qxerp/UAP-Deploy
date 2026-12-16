@@ -1,0 +1,8 @@
+.env
+build/
+dist/
+data/
+backups/
+*.tar.gz
+*.exe
+.DS_Store

@@ -1,0 +1,13 @@
+FROM node:18-alpine AS builder
+WORKDIR /src
+COPY package.json package-lock.json ./
+RUN npm ci
+COPY . .
+RUN npm run release && \
+    npx cross-env NODE_ENV=production API_SERVER=/wwwapi/ WEBPACK_PUBLIC_PATH=/dist/pack/ npx gulp generate-mainweb && \
+    npx gulp copy
+
+FROM nginx:1.27-alpine
+COPY --from=builder /src/build/ /usr/share/nginx/html/
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]

@@ -1,0 +1,65 @@
+edition: community
+runtime:
+  role: standalone
+  healthAddr: ":19090"
+
+server:
+  addr: ":9881"
+  webRoot: "web"
+
+process:
+  enabled: true
+  mongoPath: "vendor/mongo/mongod.exe"
+  mongoDataDir: "data/mongo"
+  mongoPort: 27018
+
+apiManagement:
+  masterKeyPath: "data/keys/api-master.key"
+  allowedHosts: []
+
+im:
+  enabled: true
+
+jwt:
+  # Generated or overridden at install time; change before exposing publicly.
+  secret: "uap-windows-replace-with-32-char-random-secret"
+  ttl: 168h
+
+auth:
+  tokenHeader: "Authorization"
+  tokenPrefix: "Bearer "
+  sessionTTL: 168h
+
+localfs:
+  rootDir: "data/files"
+
+seed:
+  enabled: true
+
+mongo:
+  uri: "mongodb://127.0.0.1:27018"
+  replicaSetName: "uap-win-rs0"
+  ensureReplicaSet: true
+  database: "nocode"
+  systemDatabase: "ncsystem"
+  metadataDatabase: "ncworksheet"
+  rowDatabase: "ncwsrows"
+  workflowDatabase: "ncworkflow"
+  appDatabase: "ncapp"
+  reportDatabase: "ncreport"
+
+workflow:
+  runtimeMode: native
+  codeSandbox:
+    enabled: false
+  processCount:
+    enabled: true
+    interval: 5m
+  messaging:
+    transport: "mongo"
+    commandTopic: "uap.workflow.command.v1"
+    commandBackupTopic: "uap.workflow.command.backup.v1"
+    triggerTopic: "uap.workflow.trigger.v1"
+    triggerBackupTopic: "uap.workflow.trigger.backup.v1"
+  router:
+    overflowThreshold: 1000
